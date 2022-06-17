@@ -1,9 +1,9 @@
 # Agenda (15/06/2022)
 
-### Participants:
+**Participants:**
 Alesson, Alessio, Baybars, Bülent, Ciaran, Daniel, Francis
 
-### Discussion:
+**Discussion:**
 Everybody made an introduction since it was the first meeting. People explained why they are interested in having Coqui STT in webassembly (or in general running in browser). There are industry use cases as well as open source community use cases.
 
 Ciaran started by giving a summary of what has been investigated up until now, i.e. the inability to use tf.js due to a lack of feature extractors. Hence with two options 

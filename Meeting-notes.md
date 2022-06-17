@@ -1,9 +1,11 @@
 # Agenda (15/06/2022)
 
 **Participants:**
+
 Alesson, Alessio, Baybars, Bülent, Ciaran, Daniel, Francis
 
 **Discussion:**
+
 Everybody made an introduction since it was the first meeting. People explained why they are interested in having Coqui STT in webassembly (or in general running in browser). There are industry use cases as well as open source community use cases.
 
 Ciaran started by giving a summary of what has been investigated up until now, i.e. the inability to use tf.js due to a lack of feature extractors. Hence with two options 
@@ -23,5 +25,5 @@ Participants said depending on their time they will compile and check the code. 
 bazel build --workspace_status_command="bash native_client/bazel_workspace_status_cmd.sh" -c opt --copt="-D_GLIBCXX_USE_CXX11_ABI=0" //native_client:stt_wasm_bindings --verbose_failures
 ```
 
-The instructions for compilation are currently here:
+However the compilation instructions are being updated and are currently here:
 https://github.com/Dexterp37/STT/tree/wasm#temp-how-to-target-webassembly
